@@ -2,7 +2,7 @@
 <div align="center">
 
 
- ![](https://komarev.com/ghpvc/?username=bornwithoutbones&label=family_pictures_˶ˆ꒳ˆ˵%20&base=000&color=ffffff&style=flat)
+ ![](https://komarev.com/ghpvc/?username=bornwithoutbones&label=family_pictures_˶ˆ꒳ˆ˵%20&base=000&color=000000&style=flat)
  
  <div align="center">
 
